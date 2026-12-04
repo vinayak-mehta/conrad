@@ -1335,24 +1335,6 @@
         "by": "bot",
         "cfp_end_date": "1970-01-01",
         "cfp_open": false,
-        "city": "Edinburgh",
-        "country": "United Kingdom",
-        "end_date": "2026-11-29",
-        "kind": "conference",
-        "location": "Edinburgh, United Kingdom",
-        "name": "Python E-Commerce Forum",
-        "source": "https://github.com/python-organizers/conferences",
-        "start_date": "2026-11-26",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://codehut.co.uk/2026"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
         "city": "Dakar",
         "country": "Senegal",
         "end_date": "2026-11-28",
@@ -1366,6 +1348,24 @@
             "python"
         ],
         "url": "https://www.pyconsenegambia.org"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": "Seoul",
+        "country": "South Korea",
+        "end_date": "2026-11-29",
+        "kind": "conference",
+        "location": "Seoul, South Korea",
+        "name": "PyLadies Asia Conference",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2026-11-29",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://pyladies.kr/en"
     },
     {
         "by": "bot",
@@ -1405,8 +1405,26 @@
     },
     {
         "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": "Tokyo",
+        "country": "Japan",
+        "end_date": "2026-12-12",
+        "kind": "conference",
+        "location": "Tokyo, Japan",
+        "name": "PyCon mini Tokyo",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2026-12-12",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://pythonasia.org/blog/pycon-mini-tokyo-pythonasia-2026-conference"
+    },
+    {
+        "by": "bot",
         "cfp_end_date": "2026-11-01",
-        "cfp_open": true,
+        "cfp_open": false,
         "city": "Chennai",
         "country": "IND",
         "end_date": "2026-12-20",
@@ -1423,16 +1441,34 @@
     },
     {
         "by": "bot",
+        "cfp_end_date": "2026-12-01",
+        "cfp_open": false,
+        "city": "Abidjan",
+        "country": "C\u00f4te d'Ivoire",
+        "end_date": "2027-01-23",
+        "kind": "conference",
+        "location": "Abidjan, C\u00f4te d'Ivoire",
+        "name": "PyCon CI",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2027-01-22",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://pycon.ci"
+    },
+    {
+        "by": "bot",
         "cfp_end_date": "1970-01-01",
         "cfp_open": false,
         "city": "Windhoek",
         "country": "Namibia",
-        "end_date": "2027-02-26",
+        "end_date": "2027-03-04",
         "kind": "conference",
         "location": "Windhoek, Namibia",
         "name": "PyCon Namibia",
         "source": "https://github.com/python-organizers/conferences",
-        "start_date": "2027-02-19",
+        "start_date": "2027-02-26",
         "state": null,
         "tags": [
             "python"
@@ -1443,19 +1479,37 @@
         "by": "bot",
         "cfp_end_date": "1970-01-01",
         "cfp_open": false,
-        "city": "Heidelberg",
-        "country": "Germany",
-        "end_date": "2027-04-22",
+        "city": "Hamburg",
+        "country": "DEU",
+        "end_date": "2027-02-27",
         "kind": "conference",
-        "location": "Heidelberg, Germany",
-        "name": "PyCon DE",
+        "location": "Hamburg, Germany, DEU",
+        "name": "Hamburg Python Pizza",
         "source": "https://github.com/python-organizers/conferences",
-        "start_date": "2027-04-20",
+        "start_date": "2027-02-27",
+        "state": "Germany",
+        "tags": [
+            "python"
+        ],
+        "url": "https://hamburg.python.pizza"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": "Bratislava",
+        "country": "Slovakia",
+        "end_date": "2027-03-13",
+        "kind": "conference",
+        "location": "Bratislava, Slovakia",
+        "name": "PyCon SK",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2027-03-12",
         "state": null,
         "tags": [
             "python"
         ],
-        "url": "https://pycon.de"
+        "url": "https://pycon.sk"
     },
     {
         "by": "bot",
@@ -1463,17 +1517,53 @@
         "cfp_open": false,
         "city": "Eisenstadt",
         "country": "Austria",
-        "end_date": "2027-04-27",
+        "end_date": "2027-04-12",
         "kind": "conference",
         "location": "Eisenstadt, Austria",
         "name": "PyCon Austria",
         "source": "https://github.com/python-organizers/conferences",
-        "start_date": "2027-04-25",
+        "start_date": "2027-04-11",
         "state": null,
         "tags": [
             "python"
         ],
         "url": "https://pycon.at"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": "Pilsen",
+        "country": "Czech Republic",
+        "end_date": "2027-04-18",
+        "kind": "conference",
+        "location": "Pilsen, Czech Republic",
+        "name": "PyCon CZ",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2027-04-16",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://cz.pycon.org/2027"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "2026-12-20",
+        "cfp_open": true,
+        "city": "Heidelberg",
+        "country": "Germany",
+        "end_date": "2027-04-24",
+        "kind": "conference",
+        "location": "Heidelberg, Germany",
+        "name": "PyCon DE",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2027-04-19",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://pycon.de"
     },
     {
         "by": "bot",
@@ -1513,13 +1603,13 @@
     },
     {
         "by": "bot",
-        "cfp_end_date": "1970-01-01",
+        "cfp_end_date": "2026-11-30",
         "cfp_open": false,
-        "city": "Luanda",
+        "city": "Namibe",
         "country": "Angola",
-        "end_date": "2027-05-26",
+        "end_date": "2027-05-25",
         "kind": "conference",
-        "location": "Luanda, Angola",
+        "location": "Namibe, Angola",
         "name": "PyCon Angola",
         "source": "https://github.com/python-organizers/conferences",
         "start_date": "2027-05-20",
@@ -1546,6 +1636,24 @@
             "python"
         ],
         "url": "https://www.pyohio.org"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": "Leipzig",
+        "country": "Germany",
+        "end_date": "2027-08-21",
+        "kind": "conference",
+        "location": "Leipzig, Germany",
+        "name": "EuroSciPy",
+        "source": "https://github.com/python-organizers/conferences",
+        "start_date": "2027-08-16",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://euroscipy.org"
     },
     {
         "by": "bot",
