@@ -5,161 +5,17 @@
         "cfp_open": false,
         "city": null,
         "country": null,
-        "end_date": "2026-11-02",
+        "end_date": "2026-12-13",
         "kind": "conference",
-        "location": "Bidart, France",
-        "name": "PyConFR 2026",
+        "location": "Tokyo, Japan",
+        "name": "PyCon mini Tokyo 2026",
         "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-10-29",
+        "start_date": "2026-12-12",
         "state": null,
         "tags": [
             "python"
         ],
-        "url": "http://pycon.fr/2026"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-09",
-        "kind": "conference",
-        "location": "Barcelona, Spain",
-        "name": "PyCon ES 2026",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-06",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://2026.es.pycon.org/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-16",
-        "kind": "conference",
-        "location": "Santiago, Chile",
-        "name": "PyCon Chile 2026",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-14",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://pycon.cl/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-15",
-        "kind": "conference",
-        "location": "Istanbul, Turkey",
-        "name": "Python Pizza Istanbul",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-14",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://istanbul.python.pizza/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-18",
-        "kind": "conference",
-        "location": "Online",
-        "name": "XtremePython 2026",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-17",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://xtremepython.dev/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-21",
-        "kind": "conference",
-        "location": "Online",
-        "name": "Wagtail Space 2026",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-18",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://wagtail.org/wagtail-space-2026/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-21",
-        "kind": "conference",
-        "location": "Wroclaw, Poland",
-        "name": "PyCon Wroclaw 2026",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-20",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "http://www.pyconwroclaw.com/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-22",
-        "kind": "conference",
-        "location": "Dublin, Ireland",
-        "name": "PyCon Ireland 2026",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-21",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://2026.pycon.ie/"
-    },
-    {
-        "by": "bot",
-        "cfp_end_date": "1970-01-01",
-        "cfp_open": false,
-        "city": null,
-        "country": null,
-        "end_date": "2026-11-29",
-        "kind": "conference",
-        "location": "Edinburgh, United Kingdom",
-        "name": "Python E-Commerce Forum",
-        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
-        "start_date": "2026-11-26",
-        "state": null,
-        "tags": [
-            "python"
-        ],
-        "url": "https://codehut.co.uk/2026/"
+        "url": "https://pythonasia.org/blog/pycon-mini-tokyo-pythonasia-2026-conference/"
     },
     {
         "by": "bot",
@@ -221,6 +77,24 @@
         "cfp_open": false,
         "city": null,
         "country": null,
+        "end_date": "2027-02-28",
+        "kind": "conference",
+        "location": "Hamburg, Germany, and Online",
+        "name": "Hamburg Python Pizza 2027",
+        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
+        "start_date": "2027-02-27",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://hamburg.python.pizza/"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": null,
+        "country": null,
         "end_date": "2027-03-14",
         "kind": "conference",
         "location": "Bratislava, Slovakia",
@@ -257,6 +131,24 @@
         "cfp_open": false,
         "city": null,
         "country": null,
+        "end_date": "2027-04-19",
+        "kind": "conference",
+        "location": "Pilsen, Czech Republic",
+        "name": "PyCon CZ 2027",
+        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
+        "start_date": "2027-04-16",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://cz.pycon.org/2027/"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": null,
+        "country": null,
         "end_date": "2027-04-23",
         "kind": "conference",
         "location": "Heidelberg, Germany",
@@ -286,5 +178,23 @@
             "python"
         ],
         "url": "https://ao.pycon.org/"
+    },
+    {
+        "by": "bot",
+        "cfp_end_date": "1970-01-01",
+        "cfp_open": false,
+        "city": null,
+        "country": null,
+        "end_date": "2027-08-22",
+        "kind": "conference",
+        "location": "Leipzig, Germany",
+        "name": "EuroSciPy 2027",
+        "source": "https://wiki.python.org/moin/PythonEventsCalendar",
+        "start_date": "2027-08-16",
+        "state": null,
+        "tags": [
+            "python"
+        ],
+        "url": "https://euroscipy.org/"
     }
 ]
